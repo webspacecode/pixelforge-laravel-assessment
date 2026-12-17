@@ -1,3 +1,21 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root {
+    color-scheme: dark;
+}
+
+html, body {
+    background: #111318;
+}
+
+input, textarea, select {
+    background-color: #17191d !important;
+    color: #ececec !important;
+    border-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #71717a !important;
+}
